@@ -18,7 +18,9 @@ body {
 
 /* Lock weight to 400/500 — no synthetic bold */
 strong, b { font-weight: 500; }
-em, i     { font-style: normal; }   /* kami: no italic anywhere */
+em, i     { font-style: normal; }   /* kami: no synthetic CJK slant */
+em:lang(en),
+i:lang(en) { font-style: italic; }   /* screen-only exception, Latin has a real italic */
 
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--serif);
@@ -42,11 +44,12 @@ a:hover { color: var(--brand-light); }
 
 ul, ol { padding-left: 1.5em; }
 ul li::marker { color: var(--brand); }
+ol li::marker { color: var(--brand); font-weight: 500; }
 
+/* kami subtractive rule: no quotation side bar; indent + soft text carry it */
 blockquote {
-  margin: 1em 0;
-  padding: 4px 0 4px 14px;
-  border-left: 2px solid var(--brand);
+  margin: 1em 1.25rem;
+  padding: 4px 0;
   color: var(--text-soft);
 }
 

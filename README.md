@@ -126,7 +126,7 @@ The intent is that you don't have to configure much — the design system is the
 
 ## Credit
 
-This theme implements a Hugo port of the **[Kami](https://github.com/tw93/kami)** design language by [Tw93](https://github.com/tw93). The visual system — warm parchment, single ink-blue accent, serif-led hierarchy, no italic, no cool grays — is Tw93's invention; this repo just translates it into Hugo templates and CSS.
+This theme implements a Hugo port of the **[Kami](https://github.com/tw93/kami)** design language by [Tw93](https://github.com/tw93). The visual system — warm parchment, single ink-blue accent, serif-led hierarchy, no bold, no cool grays — is Tw93's invention; this repo just translates it into Hugo templates and CSS.
 
 If you like the aesthetic, give Tw93 a star on the original Kami repo too.
 

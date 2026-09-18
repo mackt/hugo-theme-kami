@@ -7,6 +7,7 @@
   --bg:           #f5f4ed;
   --bg-lifted:    #faf9f5;
   --bg-sand:      #e8e6dc;
+  --inline-code-bg: #f0eee6;   /* one warm-gray step darker than --bg */
 
   /* Text · 4 levels, all warm */
   --text:         #141413;
@@ -23,7 +24,8 @@
 
   /* Type stacks */
   --serif-en: "Charter", Georgia, Palatino, "Times New Roman", serif;
-  --serif-cn: "Source Han Serif SC", "TsangerJinKai02",
+  --serif-cn: "Source Han Serif SC", "Source Han Serif CN", "TsangerJinKai02",
+              "Noto Serif CJK SC", "Noto Serif SC",
               "Songti SC", "STSong", Georgia, serif;
   --serif:    var(--serif-en);   /* default; overridden by html[lang] selectors below */
   --sans:     var(--serif);
@@ -46,6 +48,7 @@ html[lang="zh-Hans"] { --serif: var(--serif-cn); }
   --bg:           #141413;
   --bg-lifted:    #1f1e1c;
   --bg-sand:      #2a2926;
+  --inline-code-bg: #252421;
   --text:         #ECEAE0;
   --text-muted:   #C9C6B8;
   --text-soft:    #9A968A;
